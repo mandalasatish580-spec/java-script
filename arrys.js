@@ -17,3 +17,4 @@ console.log(nam);
 var name=["gopal","siva"]
 var sa=names.concat(name);
 console.log(sa);
+ 
